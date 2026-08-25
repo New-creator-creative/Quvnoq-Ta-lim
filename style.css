@@ -1,0 +1,948 @@
+/* =========================================
+   🎓 QUVNOQ TA'LIM
+   TO'LIQ CSS
+========================================= */
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #74c0fc,
+            #ff9ecb
+        );
+
+    color: #555;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================
+   📱 SCREEN
+========================================= */
+
+.screen {
+    width: 100%;
+    max-width: 520px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 20px;
+}
+
+
+/* =========================================
+   🏠 HOME
+========================================= */
+
+.home-container {
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.home-character {
+    font-size: 100px;
+    margin-bottom: 10px;
+
+    animation:
+        characterFloat 2s ease-in-out infinite;
+}
+
+@keyframes characterFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.home-container h1 {
+    margin: 5px 0;
+
+    color: #ff4f87;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.home-container p {
+    margin: 5px 0 15px;
+    font-weight: bold;
+}
+
+.home-score {
+    background: white;
+
+    padding: 10px 25px;
+    border-radius: 25px;
+
+    font-size: 24px;
+    font-weight: 900;
+
+    color: #ffb000;
+
+    box-shadow:
+        0 6px 0 rgba(0,0,0,.12);
+
+    margin-bottom: 25px;
+}
+
+.main-button {
+    width: 90%;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #69db7c,
+            #38d96b
+        );
+
+    color: white;
+
+    font-size: 22px;
+    font-weight: 900;
+
+    box-shadow:
+        0 7px 0 #28a745;
+}
+
+.main-button:active {
+    transform: translateY(6px);
+
+    box-shadow:
+        0 1px 0 #28a745;
+}
+
+.home-buttons {
+    width: 90%;
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.menu-button {
+    border: none;
+    border-radius: 18px;
+
+    padding: 13px 5px;
+
+    background: white;
+    color: #ff4f87;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    box-shadow:
+        0 5px 0 rgba(0,0,0,.12);
+}
+
+
+/* =========================================
+   📚 HEADER
+========================================= */
+
+.page-header {
+    display: grid;
+
+    grid-template-columns:
+        50px 1fr 70px;
+
+    align-items: center;
+    gap: 10px;
+}
+
+.page-header h2 {
+    text-align: center;
+
+    color: #ff4f87;
+
+    margin: 0;
+
+    font-size: 21px;
+}
+
+.icon-button {
+    border: none;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 16px;
+
+    background: white;
+
+    font-size: 20px;
+
+    box-shadow:
+        0 5px 0 rgba(0,0,0,.12);
+}
+
+.page-description {
+    text-align: center;
+
+    margin: 15px 0;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   📚 FANLAR
+========================================= */
+
+.category-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap: 15px;
+}
+
+.category-card {
+    border: none;
+
+    background:
+        rgba(255,255,255,.96);
+
+    border-radius: 28px;
+
+    min-height: 190px;
+
+    padding: 18px 10px;
+
+    text-align: center;
+
+    color: #555;
+
+    box-shadow:
+        0 8px 0 rgba(0,0,0,.12);
+
+    transition: .15s;
+}
+
+.category-card:active {
+    transform: translateY(6px);
+
+    box-shadow:
+        0 2px 0 rgba(0,0,0,.12);
+}
+
+.category-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: auto;
+
+    border-radius: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #74c0fc,
+            #91dcff
+        );
+
+    font-size: 40px;
+}
+
+.subject-card:nth-child(2)
+.category-icon {
+    background:
+        linear-gradient(
+            135deg,
+            #ff6b6b,
+            #ffd43b
+        );
+}
+
+.category-card h3 {
+    margin: 10px 0 5px;
+
+    color: #ff4f87;
+
+    font-size: 17px;
+}
+
+.category-card p {
+    margin: 0;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    color: #777;
+}
+
+
+/* =========================================
+   🎒 YOSH / SINF
+========================================= */
+
+.grade-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+.grade-card {
+    border: none;
+
+    min-height: 100px;
+
+    border-radius: 24px;
+
+    background: white;
+
+    box-shadow:
+        0 7px 0 rgba(0,0,0,.12);
+
+    padding: 15px;
+
+    color: #555;
+
+    font-weight: 900;
+
+    transition: .15s;
+}
+
+.grade-card:active {
+    transform: translateY(5px);
+
+    box-shadow:
+        0 2px 0 rgba(0,0,0,.12);
+}
+
+.grade-icon {
+    font-size: 35px;
+    margin-bottom: 7px;
+}
+
+.grade-title {
+    color: #ff4f87;
+    font-size: 18px;
+}
+
+.grade-subtitle {
+    margin-top: 5px;
+
+    color: #777;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   📖 MAVZULAR
+========================================= */
+
+.topic-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 14px;
+
+    margin-top: 20px;
+}
+
+.topic-card {
+    border: none;
+
+    background: white;
+
+    border-radius: 25px;
+
+    min-height: 150px;
+
+    padding: 15px 10px;
+
+    box-shadow:
+        0 7px 0 rgba(0,0,0,.12);
+
+    text-align: center;
+
+    transition: .15s;
+}
+
+.topic-card:active {
+    transform: translateY(5px);
+
+    box-shadow:
+        0 2px 0 rgba(0,0,0,.12);
+}
+
+.topic-icon {
+    font-size: 45px;
+    margin-bottom: 8px;
+}
+
+.topic-card h3 {
+    margin: 5px 0;
+
+    color: #ff4f87;
+
+    font-size: 15px;
+}
+
+.topic-card p {
+    margin: 0;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    color: #777;
+}
+
+
+/* =========================================
+   🎮 GAME
+========================================= */
+
+.game-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    font-weight: 900;
+}
+
+.game-level {
+    background: white;
+
+    padding: 9px 15px;
+
+    border-radius: 20px;
+
+    color: #ffb000;
+
+    box-shadow:
+        0 4px 0 rgba(0,0,0,.12);
+}
+
+.progress {
+    width: 100%;
+
+    height: 13px;
+
+    background:
+        rgba(255,255,255,.6);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin: 20px 0 10px;
+}
+
+.progress-fill {
+    height: 100%;
+
+    width: 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #69db7c,
+            #ffd43b,
+            #ff8787
+        );
+
+    border-radius: 20px;
+
+    transition:
+        width .3s ease;
+}
+
+.question-number {
+    text-align: center;
+
+    font-weight: 900;
+}
+
+.game-character {
+    text-align: center;
+
+    font-size: 75px;
+
+    margin: 15px 0;
+}
+
+.question {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 25px 15px;
+
+    min-height: 100px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-size: 24px;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 7px 0 rgba(0,0,0,.12);
+}
+
+.answers {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.answer {
+    border: none;
+
+    border-radius: 22px;
+
+    min-height: 125px;
+
+    color: white;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 6px 0 rgba(0,0,0,.15);
+}
+
+.answer:active {
+    transform: translateY(5px);
+}
+
+.answer.red {
+    background: #ff6b6b;
+}
+
+.answer.blue {
+    background: #4dabf7;
+}
+
+.answer.green {
+    background: #51cf66;
+}
+
+.game-message {
+    text-align: center;
+
+    min-height: 45px;
+
+    margin: 20px 0;
+
+    font-weight: 900;
+}
+
+.next-button {
+    display: block;
+
+    width: 90%;
+
+    margin: auto;
+
+    border: none;
+
+    border-radius: 20px;
+
+    padding: 15px;
+
+    background: #845ef7;
+
+    color: white;
+
+    font-weight: 900;
+
+    font-size: 17px;
+
+    box-shadow:
+        0 6px 0 #6741d9;
+}
+
+
+/* =========================================
+   🛒 SHOP
+========================================= */
+
+.shop-balance {
+    background: white;
+
+    padding: 8px 10px;
+
+    border-radius: 18px;
+
+    color: #ffb000;
+
+    font-weight: 900;
+}
+
+.shop-tabs {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 7px;
+
+    margin: 18px 0;
+}
+
+.shop-tab {
+    border: none;
+
+    border-radius: 16px;
+
+    padding: 11px 4px;
+
+    background: white;
+
+    color: #777;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 5px 0 rgba(0,0,0,.12);
+}
+
+.shop-tab.active {
+    background: #ff4f87;
+    color: white;
+}
+
+.shop-items {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap: 14px;
+}
+
+.shop-card {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 15px 10px;
+
+    text-align: center;
+
+    box-shadow:
+        0 7px 0 rgba(0,0,0,.12);
+}
+
+.shop-card-icon {
+    width: 78px;
+    height: 78px;
+
+    margin: auto;
+
+    border-radius: 23px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe66d,
+            #ff9ecb
+        );
+
+    font-size: 42px;
+}
+
+.shop-card h3 {
+    color: #ff4f87;
+
+    font-size: 15px;
+
+    margin: 10px 0 5px;
+}
+
+.shop-price {
+    color: #ffad00;
+
+    font-weight: 900;
+
+    margin-bottom: 9px;
+}
+
+.shop-buy {
+    border: none;
+
+    width: 100%;
+
+    padding: 11px 5px;
+
+    border-radius: 15px;
+
+    background: #69db7c;
+
+    color: white;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 4px 0 #28a745;
+}
+
+.shop-buy.owned {
+    background: #ffd43b;
+
+    color: #555;
+
+    box-shadow:
+        0 4px 0 #d9a900;
+}
+
+
+/* =========================================
+   🎒 INVENTAR
+========================================= */
+
+.inventory-items {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap: 14px;
+
+    margin-top: 20px;
+}
+
+.inventory-card {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 18px 10px;
+
+    text-align: center;
+
+    box-shadow:
+        0 7px 0 rgba(0,0,0,.12);
+}
+
+.inventory-icon {
+    font-size: 55px;
+}
+
+.inventory-card h3 {
+    color: #ff4f87;
+
+    font-size: 15px;
+}
+
+.inventory-select {
+    width: 100%;
+
+    border: none;
+
+    border-radius: 15px;
+
+    padding: 10px;
+
+    background: #69db7c;
+
+    color: white;
+
+    font-weight: 900;
+}
+
+.inventory-selected {
+    background: #ffd43b;
+
+    color: #555;
+}
+
+
+/* =========================================
+   🏆 LEVELS
+========================================= */
+
+.levels-container {
+    display: grid;
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+.level-card {
+    background: white;
+
+    border-radius: 22px;
+
+    padding: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    box-shadow:
+        0 6px 0 rgba(0,0,0,.12);
+}
+
+.level-card h3 {
+    margin: 0;
+
+    color: #ff4f87;
+}
+
+.level-card p {
+    margin: 3px 0 0;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   ✨ ANIMATSIYA
+========================================= */
+
+.correct-animation {
+    animation:
+        correct .5s ease;
+}
+
+.wrong-animation {
+    animation:
+        wrong .4s ease;
+}
+
+@keyframes correct {
+
+    50% {
+        transform:
+            scale(1.08)
+            rotate(3deg);
+    }
+}
+
+@keyframes wrong {
+
+    25% {
+        transform: translateX(-8px);
+    }
+
+    50% {
+        transform: translateX(8px);
+    }
+
+    75% {
+        transform: translateX(-5px);
+    }
+}
+
+
+/* =========================================
+   📱 KICHIK TELEFON
+========================================= */
+
+@media (max-width:380px) {
+
+    .screen {
+        padding: 15px;
+    }
+
+    .category-grid,
+    .grade-grid,
+    .topic-grid {
+        gap: 9px;
+    }
+
+    .category-card {
+        min-height: 165px;
+        padding: 12px 6px;
+    }
+
+    .category-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 32px;
+    }
+
+    .category-card h3 {
+        font-size: 14px;
+    }
+
+    .category-card p {
+        font-size: 10px;
+    }
+
+    .grade-card {
+        min-height: 90px;
+        padding: 10px;
+    }
+
+    .topic-card {
+        min-height: 135px;
+    }
+
+    .shop-items,
+    .inventory-items {
+        gap: 9px;
+    }
+}

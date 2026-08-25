@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quvnoq Ta'lim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ==============================
+     🏠 BOSH SAHIFA
+================================ -->
+
+<section id="homeScreen" class="screen">
+
+    <div class="home-container">
+
+        <div id="homeCharacter" class="home-character">
+            🐰
+        </div>
+
+        <h1>🎓 Quvnoq Ta'lim</h1>
+
+        <p>O‘ynab o‘rgan! 🎉</p>
+
+        <div class="home-score">
+            ⭐ <span id="homeScore">0</span>
+        </div>
+
+        <button id="playButton" class="main-button">
+            ▶️ O‘YNASH
+        </button>
+
+        <div class="home-buttons">
+
+            <button id="shopButton" class="menu-button">
+                🛒 Do‘kon
+            </button>
+
+            <button id="inventoryButton" class="menu-button">
+                🎒 Inventar
+            </button>
+
+            <button id="levelsButton" class="menu-button">
+                🏆 Bosqichlar
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     📚 FAN TANLASH
+================================ -->
+
+<section id="subjectScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button id="backSubjectHome" class="icon-button">
+            🏠
+        </button>
+
+        <h2>📚 Fan tanlang</h2>
+
+        <div></div>
+
+    </header>
+
+    <p class="page-description">
+        Qaysi fanni o‘rganamiz? 🎮
+    </p>
+
+    <div class="category-grid">
+
+        <button
+            class="category-card subject-card"
+            data-subject="math"
+        >
+
+            <div class="category-icon">
+                🧮
+            </div>
+
+            <h3>Matematika</h3>
+
+            <p>Hisoblash va mantiq</p>
+
+        </button>
+
+
+        <button
+            class="category-card subject-card"
+            data-subject="english"
+        >
+
+            <div class="category-icon">
+                🇬🇧
+            </div>
+
+            <h3>Ingliz tili</h3>
+
+            <p>English tilini o‘rganish</p>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     🎒 YOSH / SINF TANLASH
+================================ -->
+
+<section id="gradeScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button id="backGradeSubject" class="icon-button">
+            ←
+        </button>
+
+        <h2>🎒 Darajani tanlang</h2>
+
+        <div></div>
+
+    </header>
+
+    <p id="gradeDescription" class="page-description">
+        O‘zingizga mos yosh yoki sinfni tanlang 👇
+    </p>
+
+    <div id="gradeGrid" class="grade-grid"></div>
+
+</section>
+
+
+<!-- ==============================
+     📖 MAVZU TANLASH
+================================ -->
+
+<section id="topicScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button id="backTopicGrade" class="icon-button">
+            ←
+        </button>
+
+        <h2 id="topicTitle">📖 Mavzular</h2>
+
+        <div></div>
+
+    </header>
+
+    <p id="topicDescription" class="page-description">
+        Mavzuni tanlang 👇
+    </p>
+
+    <div id="topicGrid" class="topic-grid"></div>
+
+</section>
+
+
+<!-- ==============================
+     🎮 O‘YIN
+================================ -->
+
+<section id="gameScreen" class="screen hidden">
+
+    <header class="game-header">
+
+        <button id="backHomeButton" class="icon-button">
+            🏠
+        </button>
+
+        <div class="game-level">
+            ⭐ <span id="gameScore">0</span>
+        </div>
+
+        <div>
+            LVL <span id="levelNumber">1</span>
+        </div>
+
+    </header>
+
+
+    <div class="progress">
+
+        <div
+            id="progressFill"
+            class="progress-fill"
+        ></div>
+
+    </div>
+
+
+    <div class="question-number">
+
+        Savol
+        <span id="questionNumber">1</span>
+        / 10
+
+    </div>
+
+
+    <div
+        id="gameCharacter"
+        class="game-character"
+    >
+        🐰
+    </div>
+
+
+    <div
+        id="question"
+        class="question"
+    >
+        Savol yuklanmoqda...
+    </div>
+
+
+    <div
+        id="answers"
+        class="answers"
+    ></div>
+
+
+    <div
+        id="gameMessage"
+        class="game-message"
+    >
+        Javobni tanla 👇
+    </div>
+
+
+    <button
+        id="nextButton"
+        class="next-button hidden"
+    >
+        ➡️ Keyingi savol
+    </button>
+
+</section>
+
+
+<!-- ==============================
+     🛒 DO‘KON
+================================ -->
+
+<section id="shopScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button class="backButton icon-button">
+            ←
+        </button>
+
+        <h2>🛒 Do‘kon</h2>
+
+        <div class="shop-balance">
+            ⭐ <span id="shopScore">0</span>
+        </div>
+
+    </header>
+
+
+    <div class="shop-tabs">
+
+        <button
+            class="shop-tab active"
+            data-shop-tab="characters"
+        >
+            🧑‍🚀 Qahramonlar
+        </button>
+
+        <button
+            class="shop-tab"
+            data-shop-tab="backgrounds"
+        >
+            🌈 Fonlar
+        </button>
+
+        <button
+            class="shop-tab"
+            data-shop-tab="bonuses"
+        >
+            ⚡ Bonuslar
+        </button>
+
+    </div>
+
+
+    <div
+        id="shopItems"
+        class="shop-items"
+    ></div>
+
+</section>
+
+
+<!-- ==============================
+     🎒 INVENTAR
+================================ -->
+
+<section id="inventoryScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button class="backButton icon-button">
+            ←
+        </button>
+
+        <h2>🎒 Inventar</h2>
+
+        <div></div>
+
+    </header>
+
+    <div
+        id="inventoryItems"
+        class="inventory-items"
+    ></div>
+
+</section>
+
+
+<!-- ==============================
+     🏆 BOSQICHLAR
+================================ -->
+
+<section id="levelsScreen" class="screen hidden">
+
+    <header class="page-header">
+
+        <button class="backButton icon-button">
+            ←
+        </button>
+
+        <h2>🏆 Bosqichlar</h2>
+
+        <div></div>
+
+    </header>
+
+    <div
+        id="levelsContainer"
+        class="levels-container"
+    ></div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
